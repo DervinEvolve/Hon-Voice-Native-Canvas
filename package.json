@@ -31,7 +31,7 @@
     "@lumaai/luma-web": "^0.2.2",
     "@playcanvas/react": "^0.11.0",
     "@playcanvas/splat-transform": "^0.15.2",
-    "@privy-io/react-auth": "^2.24.0",
+    "@privy-io/react-auth": "^3.54.0",
     "@radix-ui/react-slot": "^1.2.3",
     "@runwayml/sdk": "^1.4.4",
     "@solana/wallet-adapter-base": "0.9.23",
